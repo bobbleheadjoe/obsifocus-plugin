@@ -28,7 +28,7 @@ BRAT keeps ObsiFocus up to date.
 
 - **Global filter:** only checkbox lines with this tag count as tasks. It's `#todo` by default. Set it to match the Tasks plugin's global filter, or leave it empty if you don't use one.
 - **Excluded folders and files:** skipped when ObsiFocus looks for tasks. `Templates` is skipped by default.
-- Task notes are read from a `Projects` folder (notes tagged `#project`, with a `project-status` property) and a `Writing` folder, the way [LifeHQ](https://lifehq.practicalpkm.com) is set up.
+- **Task note sources:** which folders hold task notes, like projects. Out of the box that's a `Projects` folder (notes tagged `#project`, with a `project-status` property) and a `Writing` folder, the way [LifeHQ](https://lifehq.practicalpkm.com) is set up. Add or remove folders, change the required tag, or add your own sources here.
 
 ObsiFocus works best with the Tasks plugin installed, which handles repeating tasks and done dates.
 
