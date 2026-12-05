@@ -32,6 +32,10 @@ BRAT keeps ObsiFocus up to date.
 
 ObsiFocus works best with the Tasks plugin installed, which handles repeating tasks and done dates.
 
+## Tasks written by older versions
+
+ObsiFocus puts its own fields (🕘 block start, ⏱ duration, ⏰ alarm) in front of the Tasks fields, so Tasks can still read every date and repeat. Versions before 0.2.2 could put them in between, which hides the dates or the 🔁 to their left from Tasks. To fix those lines, run **ObsiFocus: Fix task fields for Obsidian Tasks** once. It shows how many lines it will change before it changes anything, and it moves only those fields. Editing a task in ObsiFocus also fixes its line.
+
 ## The app
 
 ObsiFocus is also a native app for Mac, iPhone and iPad that reads and writes the same Markdown: [obsifocus.app](https://obsifocus.app).
