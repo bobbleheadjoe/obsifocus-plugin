@@ -32,6 +32,12 @@ BRAT keeps ObsiFocus up to date.
 
 ObsiFocus works best with the Tasks plugin installed, which handles repeating tasks and done dates.
 
+## Good to know
+
+- **Hand-sorted lists:** drag tasks to put a list in your own order. Any task in that list without an 🆔 gets one, written into its line, so it keeps its place when lines around it change. A repeating task keeps its place when you check it off.
+- **Callouts:** tasks inside a callout or a quote (`> - [ ] …`) count, as they do for the Tasks plugin, and editing one keeps it inside.
+- **Tasks queries:** ObsiFocus's own fields (🕘 block start, ⏱ duration, ⏰ alarm) show after the task's title, next to the Tasks plugin's dates, instead of inside the title. If a CSS snippet turns those dates into chips, add `.tasks-list-text > .obsifocus-field` to it so these match.
+
 ## Tasks written by older versions
 
 ObsiFocus puts its own fields (🕘 block start, ⏱ duration, ⏰ alarm) in front of the Tasks fields, so Tasks can still read every date and repeat. Versions before 0.2.2 could put them in between, which hides the dates or the 🔁 to their left from Tasks. To fix those lines, run **ObsiFocus: Fix task fields for Obsidian Tasks** once. It shows how many lines it will change before it changes anything, and it moves only those fields. Editing a task in ObsiFocus also fixes its line.

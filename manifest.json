@@ -1,7 +1,7 @@
 {
 	"id": "obsifocus",
 	"name": "ObsiFocus",
-	"version": "0.2.2",
+	"version": "0.2.3",
 	"minAppVersion": "1.5.7",
 	"description": "ObsiFocus's views inside Obsidian — list, board, calendar and timeline over inline Obsidian Tasks and task notes, with Inbox, Review, Logbook and People.",
 	"author": "Mike Schmitz",
